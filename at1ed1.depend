@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1615417054 source:c:\users\roxan\documents\ca\at1ed1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
